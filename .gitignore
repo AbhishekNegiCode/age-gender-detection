@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+venv-app/
+
+# Dataset
+dataset/
+UTKFace/
+*.jpg
+*.jpeg
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# TensorFlow
+*.h5
